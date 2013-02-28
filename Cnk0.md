@@ -1,1 +1,1 @@
-Believe to be world data
+Believed to be world data
