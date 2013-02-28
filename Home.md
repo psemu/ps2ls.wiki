@@ -10,11 +10,11 @@ Welcome to the ps2ls wiki!
 ## Development
 
 ### File Formats
-* PACK
-* DMA
-* DME
-* FSB
-* DMV
+* [PACK](https://github.com/RoyAwesome/ps2ls/wiki/PACK)
+* [DMA](https://github.com/RoyAwesome/ps2ls/wiki/DMA)
+* [DME](https://github.com/RoyAwesome/ps2ls/wiki/DME)
+* [FSB](https://github.com/RoyAwesome/ps2ls/wiki/FSB)
+* [DMV](https://github.com/RoyAwesome/ps2ls/wiki/DMV)
 * CNK0
 * AGR
 * CDT
