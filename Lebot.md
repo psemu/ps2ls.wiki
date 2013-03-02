@@ -5,7 +5,7 @@
 
 lebot is the patch content analysis bot that is in `#REside`
 
-### Commands
+## Commands
 
 All commands are prefixed with `.`
 
