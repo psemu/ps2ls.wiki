@@ -16,7 +16,7 @@ Patches are in the form :
 #### General
 * `ping` Returns a pong
 
-#### Census stats
+#### Census queries
 * `stats <player>` queries census for the player's stats
 * `lastquery` returns the last census query that was run
 
