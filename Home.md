@@ -9,6 +9,12 @@ Welcome to the ps2ls wiki!
 
 ## Development
 
+### IRC
+
+#REside on irc.planetside-universe.com
+
+* [Using lebot](https://github.com/RoyAwesome/ps2ls/wiki/lebot), the file database bot
+
 ### File Formats
 * [PACK](https://github.com/RoyAwesome/ps2ls/wiki/PACK)
 * [DMA](https://github.com/RoyAwesome/ps2ls/wiki/DMA)
