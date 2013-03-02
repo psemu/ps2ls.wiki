@@ -39,6 +39,6 @@ Welcome to the ps2ls wiki!
 
 * DirectX
 * PhysX
-* Scaleform
-* Morphene
-
+* [Scaleform](http://gameware.autodesk.com/scaleform)
+* [Morphene](http://www.naturalmotion.com/products/morpheme/)
+* [Fmod](http://www.fmod.org/)
