@@ -34,3 +34,11 @@ Welcome to the ps2ls wiki!
 * [NSA](https://github.com/RoyAwesome/ps2ls/wiki/NSA)
 * [LST](https://github.com/RoyAwesome/ps2ls/wiki/LST)
 * [MRN](https://github.com/RoyAwesome/ps2ls/wiki/MRN)
+
+### Technologies used for Forgelight
+
+* DirectX
+* PhysX
+* Scaleform
+* Morphene
+
