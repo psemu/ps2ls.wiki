@@ -11,7 +11,7 @@ Welcome to the ps2ls wiki!
 
 ### IRC
 
-REside on irc.planetside-universe.com
+`#REside` on irc.planetside-universe.com
 
 * [Using lebot](https://github.com/RoyAwesome/ps2ls/wiki/lebot), the file database bot
 
