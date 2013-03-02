@@ -27,3 +27,4 @@ Welcome to the ps2ls wiki!
 * [DDS](https://github.com/RoyAwesome/ps2ls/wiki/DDS)
 * [NSA](https://github.com/RoyAwesome/ps2ls/wiki/NSA)
 * LST
+* MRN
