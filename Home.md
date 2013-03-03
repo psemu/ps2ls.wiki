@@ -42,3 +42,4 @@ Welcome to the ps2ls wiki!
 * [Scaleform](http://gameware.autodesk.com/scaleform)
 * [Morphene](http://www.naturalmotion.com/products/morpheme/)
 * [Fmod](http://www.fmod.org/)
+* [LZHAM](https://code.google.com/p/lzham/) - Used for the chnk0/1 files
