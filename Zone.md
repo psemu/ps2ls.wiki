@@ -1,5 +1,5 @@
 Map data.
-
+```
 typedef struct _SZoneHdr{
 	char	FourCC[4]; //ZONE
 	char	Pad0[0x24-8];
@@ -14,8 +14,6 @@ typedef struct _SZoneHdr{
 	UINT32	ChunksY;
 	UINT32	EcoCount;
 } SZoneHdr, *lpSZoneHdr;
-
-
 void ZoneTest(){
 	UINT32 i, j, c, k, c2, tmp;
 	CDynMemoryBuffer buf(8192);
@@ -115,4 +113,6 @@ void ZoneTest(){
 	}
 	//Unknown data
 	r.Get(&c);
+	_getch();
 }
+```
