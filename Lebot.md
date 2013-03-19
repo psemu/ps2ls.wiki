@@ -21,6 +21,7 @@ Patches are in the form :
 * `lastquery` returns the last census query that was run
 
 #### Revision DB queries
+* `find <string>` Finds all files with `string` in the name
 * `lookup <filename>` Looks up the revision history for `filename`
 * `report_revinfo <patch>` Reports general information related to `patch`
 * `report_if <patch>` Reports the Interesting Files for revision `patch`.  Interesting files are files that contain a string noted in the interesting files tags.
