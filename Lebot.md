@@ -15,6 +15,7 @@ Patches are in the form :
 
 #### General
 * `ping` Returns a pong
+* `lastupdated` returns the date of the last patch for PS2 Live and Test
 
 #### Census queries
 * `stats <player>` queries census for the player's stats
@@ -26,4 +27,8 @@ Patches are in the form :
 * `report_revinfo <patch>` Reports general information related to `patch`
 * `report_if <patch>` Reports the Interesting Files for revision `patch`.  Interesting files are files that contain a string noted in the interesting files tags.
 * `report_chng <patch>` Reports all changed files in the revision.
+
+#### Messaging
+* `register <password>` registers an account with lebot
+* `togglesysmessages` enables lebot to message you when an important event occurs (currently when Planetside 2 is updated)
 
