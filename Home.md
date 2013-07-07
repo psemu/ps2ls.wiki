@@ -21,7 +21,7 @@ Welcome to the ps2ls wiki!
 * [DME](https://github.com/RoyAwesome/ps2ls/wiki/DME)
 * [FSB](https://github.com/RoyAwesome/ps2ls/wiki/FSB)
 * [DMV](https://github.com/RoyAwesome/ps2ls/wiki/DMV)
-* [CNK0](https://github.com/RoyAwesome/ps2ls/wiki/CNK0)
+* [CNK0, CNK1-CNKn](https://github.com/RoyAwesome/ps2ls/wiki/CNK0-and-CNK1-to-CNKn)
 * [AGR](https://github.com/RoyAwesome/ps2ls/wiki/AGR)
 * [CDT](https://github.com/RoyAwesome/ps2ls/wiki/CDT)
 * [CRC](https://github.com/RoyAwesome/ps2ls/wiki/CRC)
