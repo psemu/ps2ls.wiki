@@ -14,10 +14,11 @@ typedef struct _SZoneHdr{
 	UINT32	ChunksY;
 	UINT32	EcoCount;
 } SZoneHdr, *lpSZoneHdr;
+
 void ZoneTest(){
 	UINT32 i, j, c, k, c2, tmp;
 	CDynMemoryBuffer buf(8192);
-	LoadFileToBuffer("C:\\Indar.zone", buf);
+	LoadFileToBuffer("D:\\PS2GU9\\Indar.zone", buf);
 	CDynMemoryBuffer::CDynMemoryReader r(&buf);
 	SZoneHdr hdr;
 	r.Get(&hdr);
@@ -68,8 +69,12 @@ void ZoneTest(){
 		r.Get(&f); //Unknown
 
 	}
-	//Invis walls, indar doesn't have any, so not parsing
-	r.Get(&c); //Invis wall count, 0 for indar.zone at time of testing
+	//Invis walls
+	r.Get(&c); 
+	for (i = 0; i < c; i++){
+		r.Get(&c);
+		r.SeekCur(12*c); //Possibly three floats
+	}
 	//Runtime objects
 	r.Get(&c); //Count
 	for (i = 0; i < c; i++){
@@ -82,9 +87,12 @@ void ZoneTest(){
 				r.Get(&f);
 			}
 			//Rotation
+			printf("Rotation = ");
 			for (k = 0; k < 4; k++){
 				r.Get(&f);
+				printf("%f ", f);
 			}
+			printf("\n");
 			//Scale (in first three components)
 			for (k = 0; k < 4; k++){
 				r.Get(&f);
