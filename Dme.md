@@ -90,13 +90,21 @@ struct mesh_t
 // use when dmod_t::version is 4
 struct mesh_t
 {
-    byte_t unknown_0[16];
+    unsigned int draw_call_offset;
+    unsigned int draw_call_count;
+    unsigned int bone_transform_count;
+    unsigned int unknown;
     unsigned int vertex_stream_count;
     unsigned int index_size;
     unsigned int index_count;
     unsigned int vertex_count;
 };
 ```
+`draw_call_offset` is the index for the first drawcall for this mesh.
+`draw_call_count` is the number of drawcalls for this mesh.
+`bone_transform_count` should be the maximum number of bones to bind for this mesh. It's typically 64 for skinned meshes, 0 for unskinned meshes.
+
+`unknown` is always -1/0xFFFFFFFF.
 
 `vertex_stream_count` defines the number of vertex data blocks in this mesh.  When `dmod_t::version` is `3`, this value is assumed to be `1`.
 
@@ -118,7 +126,7 @@ struct vertex_stream_t
 };
 ```
 
-`bytes_per_vertex` defines the number of bytes per vertex for the vertex block.
+`bytes_per_vertex` defines the number of bytes per vertex for the vertex block (stride).
 
 `vertices` is a contiguous block of vertex data.  The length in bytes of this block is `mesh_t::bytes_per_vertex * mesh_t::vertex_count`.
 
@@ -133,23 +141,23 @@ unsigned short* indices;
 `indices` is a block of contiguous indices of length `mesh_t::index_count * sizeof(unsigned short)` that index into the vertex array.  Each sequential set of 3 indices define a triangle of the mesh in a clockwise winding order.
 
 ----
-## BONE 
+## Drawcalls
 
 ```cpp
-unsigned int bone_map_count;
+unsigned int draw_call_count;
 ```
 
 ```cpp
-struct bone_map
+struct draw_call
 {
     unsigned int unknown_0;
     unsigned int bone_start;
     unsigned int bone_count;
     unsigned int delta;
     unsigned int unknown_1;
-    unsigned int bone_end;
+    unsigned int vertex_offset;
     unsigned int vertex_count;
-    unsigned int unknown_2;
+    unsigned int index_offset;
     unsigned int index_count;
 };
 ```
