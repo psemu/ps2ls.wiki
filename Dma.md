@@ -41,7 +41,7 @@ struct material_t
 };
 ```
 
-`name_hash` is the 
+`name_hash` is assumed to be a hash of the material name.
 
 `data_length` defines the length of the `MATERIAL` block.
 
@@ -56,7 +56,7 @@ struct material_t
 ```cpp
 struct material_parameter_t
 {
-    unsigned int name_hash;
+    unsigned int semantic_hash;
     unsigned int d3dxparameter_class;
     unsigned int d3dxparameter_type;
     unsigned int data_length;
@@ -64,12 +64,11 @@ struct material_parameter_t
 };
 ```
 
-`name_hash` is the hashed name of the parameter.  Its usage is unknown.
-
+`semantic_hash` is a case sensitive Jenkins hash of the parameter's semantic.
 `d3dxparameter_class` defines the  [D3DXPARAMETER_CLASS](http://msdn.microsoft.com/en-us/library/windows/desktop/bb205378.aspx) of the parameter.
 
 `d3dxparameter_type` defines the [D3DXPARAMTER_TYPE](http://msdn.microsoft.com/en-us/library/windows/desktop/bb205380.aspx)  of the parameter.
 
 `data_length` defines size of the `material_parameter_t::data` array.
 
-`data` is a byte array of size `material_parameter_t::data_length` that defines the parameter data.
+`data` is a byte array of size `material_parameter_t::data_length` that defines the parameter data. For texture parameteres it's a 32 bit unsigned int containing the a lower case Jenkins hash of a texture name stored in `textures` or 0 for none.
