@@ -10,6 +10,7 @@ typedef struct _SCNKHeader{
 } SCNKHeader, *lpSCNKHeader;
 ````
  Compression is http://code.google.com/p/lzham/
+
 CChunk1 should also load cnk2, cnk3, etc. with a modified FourCC check.
 ````cpp
 class CLodTile {
