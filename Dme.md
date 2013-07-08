@@ -43,7 +43,7 @@ struct dmod_t
 
 ----
 ### DMAT 
-Immediately following the `DMOD` block is an inline [http://code.google.com/p/ps2ls/wiki/DMA DMA] file of length `dmod_t::dmat_length`.
+Immediately following the `DMOD` block is an inline [https://github.com/RoyAwesome/ps2ls/wiki/DMA](DMA)  file of length `dmod_t::dmat_length`.
 
 ----
 ### MODEL 
