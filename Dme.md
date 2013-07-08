@@ -43,7 +43,7 @@ struct dmod_t
 
 ----
 ### DMAT 
-Immediately following the `DMOD` block is an inline [https://github.com/RoyAwesome/ps2ls/wiki/DMA](DMA)  file of length `dmod_t::dmat_length`.
+Immediately following the `DMOD` block is an inline [DMA](https://github.com/RoyAwesome/ps2ls/wiki/DMA)  file of length `dmod_t::dmat_length`.
 
 ----
 ### MODEL 
@@ -56,7 +56,7 @@ struct model_t
 };
 ```
 
-`aabb` defines an [http://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box axis-aligned bounding box] that encompasses the model.
+`aabb` defines an [axis-aligned bounding box](http://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box) that encompasses the model.
 
 `mesh_count` is the number of `MESH` blocks that immediately follow the `MODEL` block.
 
