@@ -15,7 +15,7 @@ Patches are in the form :
 
 #### General
 * `ping` Returns a pong
-* `lastupdated` returns the date of the last patch for PS2 Live and Test
+* `lastupdate` returns the date of the last patch for PS2 Live and Test
 
 #### Census queries
 * `stats <player>` queries census for the player's stats
