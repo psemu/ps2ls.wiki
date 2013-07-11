@@ -43,3 +43,4 @@ Welcome to the ps2ls wiki!
 * [Morphene](http://www.naturalmotion.com/products/morpheme/)
 * [Fmod](http://www.fmod.org/)
 * [LZHAM](https://code.google.com/p/lzham/) - Used for the chnk0/1 files
+* Lua - Used for scripting quite a few aspects of the game
