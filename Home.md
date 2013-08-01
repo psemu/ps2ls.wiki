@@ -40,7 +40,7 @@ Welcome to the ps2ls wiki!
 * DirectX
 * PhysX
 * [Scaleform](http://gameware.autodesk.com/scaleform)
-* [Morphene](http://www.naturalmotion.com/products/morpheme/)
+* [Morphene](http://www.naturalmotion.com/middleware/morpheme/)
 * [Fmod](http://www.fmod.org/)
 * [LZHAM](https://code.google.com/p/lzham/) - Used for the chnk0/1 files
 * Lua - Used for scripting quite a few aspects of the game
