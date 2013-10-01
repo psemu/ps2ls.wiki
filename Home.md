@@ -14,6 +14,7 @@ Welcome to the ps2ls wiki!
 `#REside` on `irc.planetside-universe.com`
 
 * [Using lebot](https://github.com/RoyAwesome/ps2ls/wiki/lebot), the file database bot
+* [Useful REside tools](https://github.com/RoyAwesome/ps2ls/wiki/tools)
 
 ### File Formats
 * [PACK](https://github.com/RoyAwesome/ps2ls/wiki/PACK)
