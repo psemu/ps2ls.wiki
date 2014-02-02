@@ -4,7 +4,7 @@
 
 ## Format
 
-`DME` files are binary files written in big-endian byte order.
+`DME` files are binary files written in little-endian byte order.
 
 ```cpp
 typedef unsigned char byte_t;
