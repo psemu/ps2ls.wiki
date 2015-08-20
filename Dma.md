@@ -71,4 +71,4 @@ struct material_parameter_t
 
 `data_length` defines size of the `material_parameter_t::data` array.
 
-`data` is a byte array of size `material_parameter_t::data_length` that defines the parameter data. For texture parameteres it's a 32 bit unsigned int containing the a lower case Jenkins hash of a texture name stored in `textures` or 0 for none.
+`data` is a byte array of size `material_parameter_t::data_length` that defines the parameter data. For texture parameteres it's a 32 bit unsigned int containing the a upper case Jenkins hash of a texture name stored in `textures` or 0 for none.
